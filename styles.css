@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAV BAR */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+/* Headings centered above each section */
+#da h2,
+#controller h2,
+#about h2 {
+    width: 100%;
+    text-align: center;
+}
+
+/* FLEXBOX for side-by-side layout */
+#da, 
+#controller {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* CANDIDATE CARDS */
+
+.candidate img {
+    width: 100%;
+    height: 280px;      /* sets a fixed height */
+    object-fit: cover;  /* crops images evenly so they look consistent */
+    border-radius: 6px;
+}
+
+.candidate {
+    width: 260px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+/* candidate images with  background colors */
+.candidate.democrat img {
+    background-color: #0066ff;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.candidate.republican img {
+    background-color: #ff0000;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+
+/* Candidate Name Link Colors */
+.candidate.democrat a {
+    color: #0066ff; 
+}
+
+.candidate.republican a {
+    color: #ff0000;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #4da6ff;
+}
